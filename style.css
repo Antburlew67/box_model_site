@@ -1,0 +1,42 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px;
+    line-height: 2;
+}
+
+.content-box {
+    background: rgb(0, 255, 128);
+}
+
+.padding-box {
+    background: rgb(149, 212, 32);
+    padding: 20px;
+}
+
+.border-box {
+    background: lightblue;
+    border: 6.7px solid navy;
+}
+
+.margin-box {
+    background: rgb(1, 1, 238);
+    border: 2px solid rgb(216, 74, 216);
+    margin: 30px;
+}
+
+.full-box {
+    background: rgb(245, 140, 49);
+    padding: 20px;
+    border: 5px dashed brown;
+    margin: 40px;
+}
+
+.content-box,
+.padding-box,
+.border-box,
+.margin-box,
+.full-box {
+    width: 300px;
+    min-height: 75px;
+    margin-bottom: 45px;
+}
